@@ -1,0 +1,14 @@
+# Shortest Path Router - QGIS Plugin Requirements
+# 
+# QGIS is required and includes PyQt5, but these are listed for documentation
+# Install QGIS 3.16+ from: https://qgis.org/download/
+#
+# For development only:
+# pip install -r requirements-dev.txt
+
+# Core dependencies (included with QGIS)
+# qgis>=3.16
+# PyQt5>=5.9
+
+# Optional development dependencies
+# See requirements-dev.txt

@@ -1,0 +1,24 @@
+[general]
+name=Shortest Path Router
+qgisMinimumVersion=3.16
+description=Interactive shortest path routing between two map-clicked points using A* algorithm. Find optimal routes on any polyline network layer.
+version=1.0.0
+author=QGIS Plugin Developer
+email=lalitiaas@gmail.com
+aboutUrl=https://github.com/yourusername/shortest-path-router
+repository=https://github.com/yourusername/shortest-path-router
+tracker=https://github.com/yourusername/shortest-path-router/issues
+changelog=
+    1.0.0 - Initial release
+        - Interactive map clicking for start/end points
+        - A* pathfinding algorithm
+        - Path visualization and highlighting
+        - New layer creation (GeoJSON/Shapefile)
+        - Distance and time calculation
+        - Step-by-step directions
+tags=routing,network,shortest-path,dijkstra,a-star,navigation,analysis
+homepage=https://github.com/yourusername/shortest-path-router
+category=Analysis
+icon=icon.svg
+experimental=False
+deprecated=False
